@@ -14,23 +14,52 @@
     background-color:#30B868;
     color: #FFFFFF ;
     padding: 12.5px 16px;
-    border: none;
+    border: 1px solid #30B868;
+    border-radius: 5px;
+    font-weight: 700;
+}
+.btn2{
+    align-items: center;
+    margin: 0 auto;
+}
+.btn3{
+    background-color: transparent;
+    color:  rgba(255, 255, 255, 1);
+    padding: 12px 12px ;
+    border: 2px solid rgba(255, 255, 255, 1);
     border-radius: 5px;
     font-weight: 700;
 }
 
+.btn:hover{
+    background-color:transparent;
+    color: #30B868 ;
+    padding: 12.5px 16px;
+    border: 1px solid #30B868;
+    transition: all 0.3s ease;
+    border-radius: 5px;
+    font-weight: 700;
+}
+
+.btn3:hover{
+    background-color:#30B868;
+    color: #FFFFFF ;
+    padding: 12px 12px ;
+    border: 2px solid #30B868;
+    transition: all 0.3s ease;
+    border-radius: 5px;
+    font-weight: 700;
+}
 /* main style*/
 header{
     padding-top: 16px;
 }
 nav{
-    width: 85%;
+    width: 100%;
     max-width: 1140px;
     margin: 0 auto;
     display: flex;
     justify-content: space-between;
-    align-items: center;
-    padding: 0 32px;
     
 }
 
@@ -43,4 +72,193 @@ nav ul{
 nav ul a{
     text-decoration: none;
     color: #000000;
+}
+
+#hero{
+    width: 100%;
+    background-image: url(assets/hero-bg.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 0 auto;
+}
+
+#hero h1{
+    text-align: center;
+    font-size: 72px;
+    line-height: 84px;
+    font-weight: 700;
+    margin: 16px;
+    padding: 16px 295px;
+}
+
+.double-btn{
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
+
+#hero .text-color-1{
+    color: #FFFFFF;
+}
+#hero .text-color-2{
+    color: #30B868;
+}
+#hero p{
+    max-width: 1140px;
+    color: #FFFFFF;
+    font-size: 18px;
+    text-align: center;
+    line-height: 24px;
+    font-weight: 300;
+    margin: 0 auto;
+    padding: 0 0px 32px 0px;
+}
+
+#hero .double-btn{
+padding: 0 0 132px 0;
+}
+
+.main-caption{
+    text-align: center;
+    margin: 64px 16px;
+}
+.main-caption h1{
+    font-size: 48px;
+    line-height: 56px;
+    font-weight: 700;
+}
+.main-caption p{
+    margin-top: 16px;
+    margin-bottom: 44px;
+    font-size: 16px;
+    color: #627382;
+    font-weight: 300;
+    line-height: 20px;
+}
+
+.features {
+  padding: 60px 20px;
+  background: #fff;
+}
+
+.cards {
+  max-width: 1200px;
+  margin: auto;
+
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 260px;
+  padding: 30px 20px;
+  background: #ffffff;
+
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+}
+
+.card img {
+  width: 60px;
+  height: 60px;
+  background: #ff5a5a;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px;
+    
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+.card p {
+  font-size: 13px;
+  color: #666;
+  line-height: 1.5;
+}
+.solution{
+    display: flex;
+    margin-top: 120px;
+    /* justify-content: center; */
+    align-items: center;
+    text-align: left;
+    padding-bottom: 120px;
+}
+.solution-image{
+ margin-right: 60px;
+}
+.solution-content h5{
+    color: #30B868;
+    padding-bottom: 16px;
+}
+.solution-content h2{
+    font-size: 48px;
+    font-weight: 700;
+    padding-bottom: 16px;
+}
+.solution-content p{
+    padding-bottom: 16px;
+    color: #627382;
+}
+.checkcircle{
+    display: inline;
+}
+.ready-to-think{
+    background-color: #F7F6F2;
+    padding: 80px 0;
+    max-width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;  
+    /* gap: 16px;   */
+    justify-content: center;
+}
+.ready-to-think p{
+    font-size: 16px;
+    font-weight: 400;
+    text-align: center;
+    line-height: 24px;
+}
+
+.footer{
+    background-color: #111827;
+    color: #FFFFFF;
+    padding: 120px 120px 80px 120px;
+}
+
+.footer-content{
+    max-width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer p {
+    padding-top: 80px;
+    text-align: center;
+}
+.social-links{
+    gap: 24px;
+    font-size: 24px;
+}
+.social-links h5{
+    padding-bottom: 14px;
 }
