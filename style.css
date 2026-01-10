@@ -27,7 +27,7 @@ body {
     color: white;
 }
 .btn-green:hover{
-    background-color: #417053;
+    background-color: #27834d;
 }
 
 .btn-outline {
@@ -36,7 +36,8 @@ body {
     margin-left: 10px;
 }
 .btn-outline:hover{
-    background-color: #777;
+    border: 1px solid #30B868;
+    color: #30B868;
 }
 
 /* Navbar */
@@ -89,17 +90,17 @@ body {
     padding: 8px 12px;
     border-radius: 20px;
     font-size: 16px;
-    border: 1px solid rgba(255, 255, 255, 0.3);
 }
 .badge:hover{
-    background: #777;
+    background: #30B868;
+    color: #FFFFFF;
     transition: 0.3s;
 }
-.badge i{
+/* .badge i{
     color: #30B868;
     width: 14px;
     height: 14px;
-}
+} */
 
 .hero h1 {
     font-size: 60px;
@@ -150,9 +151,8 @@ body {
 .cards {
   max-width: 1200px;
   margin: auto;
-
   display: flex;
-  gap: 20px;
+  gap: 24px;
   justify-content: center;
   flex-wrap: wrap;
 }
@@ -161,10 +161,8 @@ body {
   width: 260px;
   padding: 30px 20px;
   background: #ffffff;
-
   border-radius: 12px;
   box-shadow: 0 8px 20px rgba(0,0,0,0.08);
-
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -182,7 +180,6 @@ body {
   align-items: center;
   justify-content: center;
   padding: 14px;
-    
   font-size: 18px;
   margin-bottom: 15px;
 }
@@ -234,7 +231,7 @@ body {
   font-size: 15px;
 }
 
-/* CTA Box */
+/* Ready To Think More Clearly? section */
 .cta-box {
   background-color: #f7f9f8;
   padding: 60px;
@@ -255,6 +252,7 @@ body {
   margin-top: 15px !important;
   color: #999;
 }
+/* Footer Section */
 .footer {
     background-color: #051622;
     color: white;
@@ -271,7 +269,7 @@ body {
 .text-white {
     color: white !important;
 }
-
+/* socaial link section */
 .social-links p {
     font-weight: 600;
     margin-bottom: 10px;
